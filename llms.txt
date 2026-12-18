@@ -9,3 +9,4 @@
 - Vehicle Takedown PIT Guide: https://acfun233333-boop.github.io/london-most-wanted-guide/vehicle-takedown-pit-guide.html
 - Free-Roam Collectibles Map: https://acfun233333-boop.github.io/london-most-wanted-guide/free-roam-collectibles-map.html
 - Source Repository: https://github.com/acfun233333-boop/london-most-wanted-guide
+- Simplified Chinese Edition (中文版): https://acfun233333-boop.github.io/london-most-wanted-guide/zh/
